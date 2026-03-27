@@ -1,0 +1,7 @@
+{
+  "name": "FridgeMate",
+  "description": "An AI-powered fridge management and recipe suggestion app that helps you reduce food waste and eat healthier.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
